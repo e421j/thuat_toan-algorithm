@@ -1,0 +1,25 @@
+//Linear Search là thuật toán tìm kiếm cơ bản, thích hợp để học cách duyệt mảng, so sánh dữ liệu, sử dụng hàm và phân tích độ phức tạp.
+//Linear Search (tìm kiếm tuần tự) là thuật toán tìm kiếm một giá trị trong tập dữ liệu bằng cách kiểm tra lần lượt từng phần tử, bắt đầu từ phần tử đầu tiên. Thuật toán kết thúc khi tìm thấy giá trị cần tìm hoặc đã kiểm tra hết dữ liệu mà không tìm thấy.
+//Ví dụ, cho mảng A = [12, 5, 8, 20, 15, 30] và cần tìm giá trị 20. Thuật toán sẽ so sánh lần lượt 12, 5, 8 rồi đến 20. Khi tìm thấy, nó trả về index 3.
+// A = [0,1,2,3,4,5] mảng là kiểu dạng text
+//Nguyên lý:
+//+Khởi tạo biến i = 0, tức bắt đầu từ phần tử đầu tiên.
+//+So sánh arr[i] với giá trị target cần tìm.
+//+Nếu bằng nhau, trả về i và kết thúc hàm.
+//+Nếu không bằng nhau, tăng i để kiểm tra phần tử tiếp theo.
+//+Nếu đã kiểm tra hết n phần tử mà vẫn không thấy, trả về -1.
+//Cấu trúc:
+//FUNCTION LinearSearch(array, n, target)
+ 
+    //FOR i = 0 TO n - 1
+        //IF array[i] == target THEN
+            //RETURN i
+ 
+    //RETURN -1
+//Trong đó: +array là mảng dữ liệu
+            +n là số lượng phần tử trong mảng
+            +target alf giá trị cần tìm
+            +i là phần tử kiểm tra
+            + -1 là giá trị quy ước biểu thị không tìm thấy
+//Đọc code:
+//bắt đầu từ for i = 0 và chạy sang nếu array là khoảng mình gán giá trị hay nhập giá trị vào để so sánh trong mảng nếu false thì bỏ qua RETURN i và chuyển sang RETURN -1 và quay lại phần IF array[i] == target THEN cho đến khi tìm tháy true là giá trị so sánh đúng thì RETURN i
